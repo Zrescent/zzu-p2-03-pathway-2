@@ -1,0 +1,22 @@
+{
+  "title": "Synthetic A/B/C pathway",
+  "synthetic": true,
+  "compartments": [
+    {"id": "C1", "label": "Synthetic compartment"}
+  ],
+  "entities": [
+    {"id": "A", "name": "A", "type": "protein", "species": "Synthetic species", "compartment": "C1"},
+    {"id": "B", "name": "B", "type": "protein", "species": "Synthetic species", "compartment": "C1"},
+    {"id": "C", "name": "C", "type": "protein", "species": "Synthetic species", "compartment": "C1"}
+  ],
+  "relations": [
+    {"id": "R1", "type": "activation", "source": "A", "target": "B", "evidence_ids": ["E1"]},
+    {"id": "R2", "type": "inhibition", "source": "B", "target": "C", "evidence_ids": ["E2"]}
+  ],
+  "evidence": [
+    {"id": "E1", "source_id": "SRC001", "locator": "Paragraph 1", "quote": "protein A activates protein B", "source_type": "synthetic"},
+    {"id": "E2", "source_id": "SRC001", "locator": "Paragraph 2", "quote": "protein B inhibits protein C", "source_type": "synthetic"}
+  ],
+  "limitations": ["Synthetic interface test only; no biological claim."],
+  "changes": []
+}

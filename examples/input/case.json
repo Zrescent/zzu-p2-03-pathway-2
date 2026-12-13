@@ -1,0 +1,9 @@
+{
+  "case_id": "synthetic-abc-minimal",
+  "output_contract": {
+    "title": "Synthetic A/B/C interface test",
+    "deliverables": ["layered editable SVG", "PNG", "PDF"],
+    "evidence_required": true,
+    "preserve_original_names": true
+  }
+}
